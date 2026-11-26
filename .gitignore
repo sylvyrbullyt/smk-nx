@@ -1,0 +1,8 @@
+build/
+*.elf
+*.nacp
+*.map
+*.sfc
+*.smc
+*.srm
+*.nro
